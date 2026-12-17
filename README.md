@@ -113,6 +113,8 @@ oho-api 是一套可以私有化部署的 AI API 网关与运营平台。它把�
 
 ### 包里有什么
 
+> 注意：DEFAULT_CURRENCY=USD 必须是USD，内置就是USD结算
+
 | 文件 | 用途 |
 |---|---|
 | `compose.yaml` | 应用、PostgreSQL、Redis 与一次性数据库迁移 |
